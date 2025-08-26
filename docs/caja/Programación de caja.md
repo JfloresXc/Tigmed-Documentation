@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Programación de Caja
+#  Programación de Caja
 
 ## 1. Descripción general
 

@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Operaciones de Caja
+# Operaciones de Caja
 
 ## 1. Descripción general
 

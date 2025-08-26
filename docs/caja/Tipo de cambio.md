@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Tipo de Cambio
+# Tipo de Cambio
 
 ## 1. Descripción general
 

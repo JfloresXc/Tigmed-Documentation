@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Solicitud de Nota Contable
+#  Solicitud de Nota Contable
 
 ## 1. Descripción general
 

@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Liquidación de Cierre de Caja
+#  Liquidación de Cierre de Caja
 
 ## 1. Descripción general
 

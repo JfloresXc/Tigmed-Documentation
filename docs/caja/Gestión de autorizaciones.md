@@ -1,4 +1,4 @@
-# Documentación Funcional - Submódulo Gestión de Autorizaciones
+# Gestión de Autorizaciones
 
 ## 1. Descripción general
 
