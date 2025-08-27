@@ -124,7 +124,7 @@ const config: Config = {
             },
             {
               label: 'Tigfarma',
-              href: 'https://x.com/docusaurus',
+              href: 'https://libey.com.pe/tigfarma/',
             },
           ],
         },

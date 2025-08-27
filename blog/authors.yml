@@ -1,8 +1,14 @@
 tigmed:
   name: Equipo Libey
   title: Desarrolladores del Sistema de Citas Médicas
-  url: https://tigmed.com
-  image_url: https://via.placeholder.com/150/0066cc/ffffff?text=T
+  url: https://cem.tigmed.com.pe/
+  image_url: https://libey.com.pe/wp-content/uploads/2024/10/Tig-Farma_software-de-gestion-para-farmacias-av-golf-de-los-incas-peru-768x1024.jpg
+  image_alt: Libey
+  description: Sistema de gestión de farmacias en Perú
+  tags:
+    - Tigmed
+    - Tigfarma
+    - Tigmed
   page: true
   socials:
     github: tigmed
