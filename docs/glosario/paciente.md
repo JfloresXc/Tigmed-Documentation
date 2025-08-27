@@ -8,7 +8,7 @@ Un **Paciente** es una persona que recibe o va a recibir atención médica en la
 
 ## Definición
 
-En el sistema Tigmed, un paciente es cualquier individuo registrado en el sistema que busca, recibe o ha recibido servicios de atención médica. El sistema mantiene un registro completo de información personal, médica y administrativa de cada paciente.
+En el sistema Libey, un paciente es cualquier individuo registrado en el sistema que busca, recibe o ha recibido servicios de atención médica. El sistema mantiene un registro completo de información personal, médica y administrativa de cada paciente.
 
 ## Información del Paciente
 

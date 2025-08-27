@@ -1,10 +1,10 @@
-# Documentación Tigmed - Sistema de Citas
+# Documentación Libey - Sistema de Citas
 
 Este sitio web de documentación está construido usando [Docusaurus](https://docusaurus.io/), un generador de sitios web estáticos moderno.
 
 ## Acerca de este proyecto
 
-Esta es la documentación oficial del **Sistema Tigmed**. Contiene:
+Esta es la documentación oficial del **Sistema Libey**. Contiene:
 
 - 📖 **Documentación completa** del sistema
 - 🗓️ **Guías de gestión de citas** médicas
@@ -57,29 +57,6 @@ my-website/
 3. **Actualizar configuración**: Modifica `docusaurus.config.ts`
 4. **Personalizar estilos**: Edita archivos en `src/css/`
 
-## Despliegue
-
-Usando SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Sin usar SSH:
-
-```bash
-GIT_USER=<Tu usuario de GitHub> npm run deploy
-```
-
-Si estás usando GitHub Pages para hosting, este comando es una forma conveniente de construir el sitio web y hacer push a la rama `gh-pages`.
-
-## Soporte
-
-Para soporte técnico o preguntas sobre la documentación:
-- 📧 Email: soporte@tigmed.com
-- 🌐 Web: www.tigmed.com
-- 📚 Documentación: Esta misma página
-
 ---
 
-**Desarrollado por el Equipo Tigmed** 💙
+**Desarrollado por el Equipo Libey** 💙

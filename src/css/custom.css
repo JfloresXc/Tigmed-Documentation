@@ -6,7 +6,7 @@
 
 /* You can override the default Infima variables here. */
 :root {
-  /* Colores principales del sistema Tigmed */
+  /* Colores principales del sistema Libey */
   --ifm-color-primary: #1087e8;
   --ifm-color-primary-dark: #0d6fd1;
   --ifm-color-primary-darker: #0c68c4;
@@ -51,7 +51,7 @@
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(16, 135, 232, 0.1);
   
-  /* Colores personalizados del sistema Tigmed */
+  /* Colores personalizados del sistema Libey */
   --tigmed-blue-primary: #1087e8;
   --tigmed-blue-light: #4da1ff;
   --tigmed-blue-dark: #001c2c40;
@@ -103,7 +103,7 @@
   --docusaurus-highlighted-code-line-bg: rgba(77, 161, 255, 0.3);
 }
 
-/* Estilos personalizados para elementos del sistema Tigmed */
+/* Estilos personalizados para elementos del sistema Libey */
 .tigmed-header {
   background-color: var(--tigmed-gray-light);
   border-bottom: 1px solid var(--tigmed-gray-blue);

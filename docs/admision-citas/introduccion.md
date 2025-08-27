@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Introducción a Admisión y Citas
 
-El módulo de **Admisión y Citas** es fundamental para el funcionamiento del sistema Tigmed. Este módulo integra dos procesos críticos: la admisión hospitalaria de pacientes y la gestión de citas médicas.
+El módulo de **Admisión y Citas** es fundamental para el funcionamiento del sistema Libey. Este módulo integra dos procesos críticos: la admisión hospitalaria de pacientes y la gestión de citas médicas.
 
 ## ¿Qué incluye este módulo?
 
@@ -116,4 +116,4 @@ Este módulo se conecta estrechamente con:
 
 ---
 
-El módulo de Admisión y Citas es la base operativa del sistema Tigmed, asegurando una gestión eficiente y organizada de la atención médica.
+El módulo de Admisión y Citas es la base operativa del sistema Libey, asegurando una gestión eficiente y organizada de la atención médica.

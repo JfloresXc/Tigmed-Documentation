@@ -1,7 +1,7 @@
 tigmed:
-  label: Tigmed
+  label: Libey
   permalink: /tigmed
-  description: Sistema Tigmed
+  description: Sistema Libey
 
 citas-medicas:
   label: Citas Médicas

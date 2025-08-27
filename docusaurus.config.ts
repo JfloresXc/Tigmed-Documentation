@@ -5,9 +5,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Tigmed Documentation',
-  tagline: 'Documentación del Sistema Tigmed',
-  favicon: 'img/logo-cem.png',
+  title: 'Libey Documentación',
+  tagline: 'Documentación del Sistema Libey',
+  favicon: 'img/favicon.png',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
   future: {
@@ -75,12 +75,14 @@ const config: Config = {
 
   themeConfig: {
     // Replace with your project's social card
-    image: 'img/docusaurus-social-card.jpg',
+    image: 'img/docusaurus-social-card.webp',
     navbar: {
       title: '',
       logo: {
-        alt: 'Clínica de Especialidades Médicas Logo',
-        src: 'img/logo-cem.png',
+        alt: 'Libey Logo',
+        src: 'img/logo-libey-home.png',
+        style: {
+        },
       },
       items: [
         {
@@ -91,7 +93,7 @@ const config: Config = {
         },
         {to: '/blog', label: 'Novedades', position: 'left'},
         {
-          href: 'https://github.com/tigmed/appointment-web',
+          href: 'https://github.com/JfloresXc/Tigmed-Documentation?tab=readme-ov-file',
           label: 'GitHub',
           position: 'right',
         },
@@ -110,24 +112,24 @@ const config: Config = {
           ],
         },
         {
-          title: 'Community',
+          title: 'Proyectos',
           items: [
             {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
+              label: 'Tigmed',
+              href: 'https://cem.tigmed.com.pe/',
             },
             {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
+              label: 'Portal Paciente',
+              href: 'https://portalpaciente-cem.tigmed.com.pe/',
             },
             {
-              label: 'X',
+              label: 'Tigfarma',
               href: 'https://x.com/docusaurus',
             },
           ],
         },
         {
-          title: 'More',
+          title: 'Más',
           items: [
             {
               label: 'Blog',
@@ -135,12 +137,12 @@ const config: Config = {
             },
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: 'https://github.com/JfloresXc/Tigmed-Documentation?tab=readme-ov-file',
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Tigmed. Sistema de Gestión de Citas Médicas.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Libey. `,
     },
     prism: {
       theme: prismThemes.github,

@@ -1,0 +1,8 @@
+{
+    "label": "Caja",
+    "position": 2,
+    "link": {
+      "type": "generated-index",
+      "description": "Todo sobre la gestión de caja en el sistema Libey"
+    }
+  }

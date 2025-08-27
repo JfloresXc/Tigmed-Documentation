@@ -2,54 +2,42 @@
 sidebar_position: 1
 ---
 
-# Bienvenido al Sistema Tigmed
+# Bienvenido a Libey
 
-¡Descubre cómo funciona nuestro **Sistema de Gestión de Citas Médicas** en menos de 5 minutos!
+¡Descubre cómo funciona nuestro **Sistema de Gestión en Salud** en menos de 5 minutos!
 
-## ¿Qué es Tigmed Citas?
+## ¿Qué es Libey?
 
-Tigmed Citas es una plataforma integral diseñada para facilitar la **gestión de citas médicas** en instituciones de salud. Nuestro sistema permite a los usuarios programar, reprogramar y gestionar citas de manera eficiente.
+**Libey** es una empresa peruana con más de **30 años de experiencia** en el sector salud. No solo somos expertos en Tecnología, **somos expertos en Salud**.
 
-### Características principales
+### Nuestra Historia
 
-- **📅 Gestión de Calendarios**: Visualiza y administra las citas médicas de forma intuitiva
-- **👥 Registro de Pacientes**: Sistema completo para el manejo de información de pacientes
-- **🏥 Configuración de Equipos**: Administra los recursos médicos y equipamiento
-- **💳 Gestión de Seguros**: Integración con sistemas de seguros y planes de salud
-- **📊 Reportes**: Genera informes detallados sobre citas y procedimientos
-- **🔐 Seguridad**: Autenticación segura y protección de datos médicos
+Libey fue fundada por el **Dr. Alfredo Vásquez Rodríguez**, neurocirujano con más de 30 años de experiencia en la gestión clínica y farmacéutica en Perú. A través de su trabajo como Gerente General en la Clínica de Especialidades Médicas de San Borja - donde implementó uno de los centros quirúrgicos más avanzados del país -, el Dr. Vásquez identificó los desafíos de la gestión en salud del mercado peruano.
 
-## Módulos del Sistema
+**Es así como nace Libey, junto con un Equipo Directivo y Operativo que fue detectando las deficiencias de los sistemas tecnológicos de gestión disponibles en el mercado actual** y con el soporte de un sólido equipo de 20+ desarrolladores de software y especialistas en el sector.
 
-### 🏥 Admisión y Citas
-Módulo integral que combina la gestión de admisiones hospitalarias y citas médicas:
-- Registro de ingreso de pacientes
-- Programación y reprogramación de citas
-- Asignación de habitaciones y consultorios
-- Gestión de staff médico
-- Seguimiento completo de casos
+## Nuestras Soluciones
 
-### 💰 Caja -----------------
-Centro financiero para todas las operaciones monetarias:
-- Procesamiento de pagos y cobros
-- Gestión de autorizaciones de seguros
-- Control de operaciones de caja
-- Reportes financieros y contables
-- Liquidación y cierre diario
+Tigfarma, Tigmed y Enazul son **soluciones tecnológicas desarrolladas íntegramente in house** y diseñadas específicamente para responder a los retos del mercado peruano, luego de muchos años viviéndolos en carne propia.
 
-### ⚙️ Configuración del Sistema
-Personalización y configuración de parámetros:
-- Configuración de equipos médicos
-- Gestión de usuarios y permisos
-- Personalización de notificaciones
-- Parámetros del sistema
+### 🏥 Tigmed - Consultorios Independientes y Centros Médicos
+- **Gestión de Citas**: Programa, reprograma y gestiona citas médicas de manera eficiente
+- **Registro de Pacientes**: Sistema completo para el manejo de información de pacientes
+- **Configuración de Equipos**: Administra los recursos médicos y equipamiento
+- **Gestión de Seguros**: Integración con sistemas de seguros y planes de salud
+- **Reportes**: Genera informes detallados sobre citas y procedimientos
+- **Seguridad**: Autenticación segura y protección de datos médicos
 
-### 📚 Glosario
-Definiciones y conceptos importantes:
-- Términos médicos y administrativos
-- Procesos y procedimientos
-- Relaciones entre módulos
-- Documentación de referencia
+### 💊 Tigfarma - Farmacias y Cadenas de Botica
+- Gestión integral de inventarios
+- Control de caducidad de medicamentos
+- Integración con proveedores
+- Reportes de ventas y rentabilidad
+
+### 🏢 Enazul - ERP para Empresas Pequeñas y Medianas
+- Solución completa de gestión empresarial
+- Adaptado al mercado peruano
+- Módulos integrados de contabilidad, inventarios y ventas
 
 ## Beneficios para tu Institución
 
@@ -77,6 +65,12 @@ Definiciones y conceptos importantes:
 - Comunicación clara y oportuna
 - Acceso a información de citas
 
+## Nuestro Compromiso
+
+**Sabemos que los usuarios suelen utilizar solo un 20% de las funcionalidades del software, y cuando finalmente lo entienden, sale otra versión.**
+
+**Nos comprometemos con capacitaciones constantes y actualizaciones para que lo uses y entiendas al 100% a la brevedad.**
+
 ## Tecnología Moderna
 
 Nuestro sistema está construido con tecnologías de vanguardia que garantizan:
@@ -91,6 +85,15 @@ Explora nuestra documentación para conocer más sobre:
 - [Admisión y Citas](./admision-citas/introduccion)
 - [Glosario de Términos](./glosario/cita-medica)
 
+## Contacto
+
+- 📧 **Email**: contacto@libey.com.pe
+- 📱 **Teléfono**: +51-997-574-101
+- 🏢 **Dirección**: Centro Empresarial Golf de los Incas, Oficina 606, Surco
+- 🌐 **Web**: [www.libey.com.pe](https://libey.com.pe)
+
 ---
+
+**¿Si te aseguramos que aumentarás tu productividad, nos das una oportunidad?**
 
 ¿Necesitas ayuda? Contacta a nuestro equipo de soporte técnico o consulta nuestra documentación detallada.

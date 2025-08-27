@@ -8,7 +8,7 @@ Un **Equipo Médico** es cualquier dispositivo, instrumento o aparato utilizado 
 
 ## Definición
 
-En el sistema Tigmed, los equipos médicos son recursos físicos que deben ser gestionados, programados y mantenidos para garantizar la prestación eficiente de servicios de salud. El sistema permite registrar, configurar y administrar todos los equipos médicos de la institución.
+En el sistema Libey, los equipos médicos son recursos físicos que deben ser gestionados, programados y mantenidos para garantizar la prestación eficiente de servicios de salud. El sistema permite registrar, configurar y administrar todos los equipos médicos de la institución.
 
 ## Tipos de Equipos Médicos
 

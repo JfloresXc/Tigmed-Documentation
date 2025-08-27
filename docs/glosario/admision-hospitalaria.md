@@ -8,7 +8,7 @@ La **Admisión Hospitalaria** es el proceso formal de ingreso de un paciente a l
 
 ## Definición
 
-En el sistema Tigmed, la admisión hospitalaria representa el conjunto de procedimientos administrativos y médicos necesarios para el ingreso, estadía y alta de un paciente en la institución.
+En el sistema Libey, la admisión hospitalaria representa el conjunto de procedimientos administrativos y médicos necesarios para el ingreso, estadía y alta de un paciente en la institución.
 
 ## Tipos de Admisión
 

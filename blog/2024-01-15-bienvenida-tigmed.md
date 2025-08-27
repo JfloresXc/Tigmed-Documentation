@@ -1,13 +1,13 @@
 ---
 slug: bienvenida-sistema-tigmed
-title: Bienvenido al Sistema Tigmed
+title: Bienvenido al Sistema Libey
 authors: [tigmed]
 tags: [tigmed, citas-medicas, sistema, bienvenida]
 ---
 
-# ¡Bienvenido al Sistema Tigmed!
+# ¡Bienvenido al Sistema Libey!
 
-Nos complace presentarte la documentación oficial del **Sistema Tigmed**, una plataforma integral diseñada para revolucionar la manera en que las instituciones de salud gestionan sus citas y recursos médicos.
+Nos complace presentarte la documentación oficial del **Sistema Libey**, una plataforma integral diseñada para revolucionar la manera en que las instituciones de salud gestionan sus citas y recursos médicos.
 
 <!-- truncate -->
 
@@ -102,6 +102,6 @@ Estamos comprometidos con:
 
 ---
 
-¡Gracias por elegir Tigmed para la gestión de citas médicas de tu institución! Estamos aquí para acompañarte en cada paso de tu transformación digital.
+¡Gracias por elegir Libey para la gestión de citas médicas de tu institución! Estamos aquí para acompañarte en cada paso de tu transformación digital.
 
-**Equipo Tigmed** 💙
+**Equipo Libey** 💙

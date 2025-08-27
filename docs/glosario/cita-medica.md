@@ -8,7 +8,7 @@ Una **Cita Médica** es una reserva programada de tiempo entre un paciente y un 
 
 ## Definición
 
-En el sistema Tigmed, una cita médica representa un espacio de tiempo específico asignado para que un paciente reciba atención médica de un profesional de la salud en una fecha y hora determinadas.
+En el sistema Libey, una cita médica representa un espacio de tiempo específico asignado para que un paciente reciba atención médica de un profesional de la salud en una fecha y hora determinadas.
 
 ## Componentes de una Cita
 

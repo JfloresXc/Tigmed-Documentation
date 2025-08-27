@@ -8,7 +8,7 @@ La **Cuenta del Paciente** es el registro financiero completo de un paciente dur
 
 ## Definición
 
-En el sistema Tigmed, la cuenta del paciente consolida todos los gastos y cobros relacionados con la atención médica recibida, proporcionando un control financiero detallado y transparente.
+En el sistema Libey, la cuenta del paciente consolida todos los gastos y cobros relacionados con la atención médica recibida, proporcionando un control financiero detallado y transparente.
 
 ## Objetivo
 
