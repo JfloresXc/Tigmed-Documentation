@@ -7,6 +7,7 @@ import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 
 import styles from './index.module.css';
+import { KeycloakProvider, ProtectedRoute } from '../keycloak';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
@@ -21,7 +22,7 @@ function HomepageHeader() {
           <Link
             className="button button--secondary button--lg"
             to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            Tigmed Tutorial - 5min ⏱️
           </Link>
         </div>
       </div>
@@ -35,10 +36,16 @@ export default function Home(): ReactNode {
     <Layout
       title={`${siteConfig.title}`}
       description="Description will go into a meta tag in <head />">
+      {/* <KeycloakProvider>
+        <ProtectedRoute>
+          
+        </ProtectedRoute>
+      </KeycloakProvider> */}
+
       <HomepageHeader />
-      <main>
-        <HomepageFeatures />
-      </main>
+          <main>
+            <HomepageFeatures />
+          </main>
     </Layout>
   );
 }

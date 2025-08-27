@@ -77,17 +77,17 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
-      title: '',
-      logo: {
-        alt: 'Clínica de Especialidades Médicas Logo',
-        src: 'img/logo-cem.png',
-      },
+      title: 'Documentación',
+      // logo: {
+      //   alt: 'Clínica de Especialidades Médicas Logo',
+      //   src: 'img/logo-cem.png',
+      // },
       items: [
         {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: 'Documentación',
+          label: 'Módulos',
         },
         {to: '/blog', label: 'Novedades', position: 'left'},
         {

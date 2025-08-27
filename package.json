@@ -4,12 +4,14 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "start": "docusaurus start",
+    "start": "docusaurus start --no-open --port 4213",
     "build": "docusaurus build",
+    "build:microfrontend": "webpack --config webpack.single-spa.config.js",
+    "build:all": "npm run build && npm run build:microfrontend",
+    "serve": "docusaurus serve --no-open --port 4213",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
-    "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc"
@@ -18,17 +20,30 @@
     "@docusaurus/core": "3.8.1",
     "@docusaurus/preset-classic": "3.8.1",
     "@mdx-js/react": "^3.0.0",
+    "@react-keycloak/web": "^3.4.0",
     "clsx": "^2.0.0",
     "docusaurus-lunr-search": "^3.6.0",
+    "keycloak-js": "^26.2.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "single-spa": "^6.0.3"
   },
   "devDependencies": {
+    "@babel/core": "^7.28.3",
+    "@babel/plugin-transform-runtime": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "@babel/preset-typescript": "^7.27.1",
     "@docusaurus/module-type-aliases": "3.8.1",
     "@docusaurus/tsconfig": "3.8.1",
     "@docusaurus/types": "3.8.1",
-    "typescript": "~5.6.2"
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "single-spa-react": "^6.0.2",
+    "style-loader": "^4.0.0",
+    "typescript": "~5.6.2",
+    "webpack-cli": "^6.0.1"
   },
   "browserslist": {
     "production": [
