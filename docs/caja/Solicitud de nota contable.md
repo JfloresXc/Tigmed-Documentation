@@ -1,38 +1,30 @@
 #  Solicitud de Nota Contable
 
-## 1. Descripción general
+## 1. Descripción de busqueda
 
-Este submódulo permite realizar búsquedas y gestión de notas contables mediante diferentes criterios para obtener comprobantes o solicitudes específicas. Está diseñado para facilitar la identificación rápida y precisa de documentos contables registrados en el sistema, apoyando la gestión y auditoría financiera.
+En solicitud de nota contables vamos a poder hacer la búsqueda correspondiente, en donde vamos a tener que ingresar si estamos buscando comprobantes o solicitudes (1), después vamos a ingresar el tipo de documento (2), después, luego ingresaríamos el número de documento.
+ 
+<img width="1121" height="526" alt="image" src="https://github.com/user-attachments/assets/07da4b6b-0cbb-4266-87a1-4d9c60ce2a2d" />
 
-## 2. Alcance y objetivos
+Si queremos hacer una busque más extensa, ingresaríamos al apartado de búsqueda avanzada.
 
-El submódulo cubre la funcionalidad de búsqueda avanzada de notas contables y solicitudes, permitiendo filtrar resultados con base en varios criterios relacionados con documentos y ventas. El objetivo principal es optimizar el acceso a la información contable registrada, facilitando su consulta y validación por parte de usuarios autorizados.
+<img width="1121" height="529" alt="image" src="https://github.com/user-attachments/assets/de098a50-f39b-4240-8943-34e036a7ba94" />
 
-## 3. Funcionalidades principales
 
-- Búsqueda por tipo de documento y número de documento asociado.
-- Selección de rango de fechas para acotar la búsqueda.
-- Opción de búsqueda avanzada que incluye filtros por nombre o razón social.
-- Filtros adicionales para seleccionar tipo de documento de venta, tipo de serie y correlativo.
+En este apartado, vamos a poder agregar los siguientes datos, que serían la razón social (1), el tipo de documento de venta ya sea una factura, boleta o cualquier otro tipo de tipo de venta (2), también podríamos ingresar la serie que se está buscando (3), como también podríamos ingresar el correlativo correspondiente (4).
 
-## 4. Historias de Usuario
+<img width="1121" height="561" alt="image" src="https://github.com/user-attachments/assets/1d203242-8d58-4cf5-85ad-5437b7712c55" />
 
-(Se desarrollarán historias de usuario específicas para la búsqueda de nota contable con sus respectivos criterios de aceptación, validaciones, integraciones y mensajes de error.)
+Una vez ingresado los datos, le dariamos al boton buscar.
 
-## 5. Flujos de trabajo / Casos de uso
+## 2. Crear una nota
 
-### Flujo principal de búsqueda de nota contable
+Si queremos generar una nota, seleccionaríamos el icono que se muestra a continuación 
 
-1. El usuario accede al módulo de solicitud de nota contable.
-2. Ingresa el tipo de documento y el número de documento específico.
-3. Define un rango de fechas para filtrar los resultados.
-4. Opcionalmente activa la opción de búsqueda avanzada.
-5. En búsqueda avanzada, el usuario puede ingresar nombre o razón social, el tipo de documento de venta, tipo de serie y correlativo.
-6. El sistema procesa los filtros y presenta la lista de comprobantes o solicitudes que cumplen con los criterios.
-7. El usuario revisa y selecciona el documento deseado para acciones posteriores.
+<img width="1121" height="529" alt="image" src="https://github.com/user-attachments/assets/e6472f41-0e65-4e4d-9e35-253e210cb86a" />
 
-## 6. Anexos / referencias
+Esto nos mostrara la siguiente ventana, en donde vamos a poder ingresar, el tipo de nota contable (1), el tipo de operación (2), ingresaríamos también el motivo (3) y también podríamos ingresar algunas observaciones (4) que tengamos.
 
-- Diagrama de flujo del proceso de búsqueda de nota contable.
-- Documentación técnica sobre formatos de documentos y validaciones de campos.
-- Referencias a políticas contables relacionadas con la gestión de comprobantes.
+<img width="1123" height="586" alt="image" src="https://github.com/user-attachments/assets/2b22d156-dd28-4b42-9245-1a4ca6a22f07" />
+
+Despues de ellos le dariamos al boton de guardar.
